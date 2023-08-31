@@ -1,23 +1,23 @@
-This Mod for TIBCO Spotfire® makes it easy to visualize long texts in Spotfire. It is particularly useful when viewing texts that have varying lengths such as human written comments or log entries.
+This Mod for Spotfire® makes it easy to visualize long texts in Spotfire. It is particularly useful when viewing texts that have varying lengths such as human written comments or log entries.
 
 _This mod was made possible by a great team of 3rd year students of the Bachelor’s program Software Engineering and Management at Gothenburg University (Course DIT827). Thanks to the project owners: Alexander Strand, Emanuel Dellsen, Hartmut Fischer, Jonatan Vaara and Karl Westgårdh._
 
 # Installation
 
-## Opening the visualization in TIBCO Spotfire® Analyst
+## Opening the visualization in Spotfire® Analyst
 
-1. From this repository [Releases section](https://github.com/tibcoSoftware/spotfire-mod-textcard/releases), locate and download the .mod file.
-2. Drag the .mod file into an analysis in TIBCO Spotfire® Analyst.
+1. From this repository [Releases section](https://github.com/spotfiresoftware/spotfire-mod-textcard/releases), locate and download the .mod file.
+2. Drag the .mod file into an analysis in Spotfire® Analyst.
 
-For information on how to use and share visualizations mods, [read the TIBCO Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_what_is_a_visualization_mod_.htm).
+For information on how to use and share visualizations mods, [read the Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_what_is_a_visualization_mod_.htm).
 
-## Running the project in TIBCO Spotfire®
+## Running the project in Spotfire®
 
-1. From this repository [Releases section](https://github.com/tibcoSoftware/spotfire-mod-textcard/releases), locate and download the source code.
-2. [Build the project](https://github.com/tibcoSoftware/spotfire-mod-textcard) in your preferred code editor. [Microsoft Visual Studio Code](https://code.visualstudio.com) is highly recommended.
-3. Open an analysis in TIBCO Spotfire® and select Tools > Development > Create visualization mod from the menubar to connect to the project.
+1. From this repository [Releases section](https://github.com/spotfiresoftware/spotfire-mod-textcard/releases), locate and download the source code.
+2. [Build the project](https://github.com/spotfiresoftware/spotfire-mod-textcard) in your preferred code editor. [Microsoft Visual Studio Code](https://code.visualstudio.com) is highly recommended.
+3. Open an analysis in Spotfire® and select Tools > Development > Create visualization mod from the menubar to connect to the project.
 
-For information on how to get started with visualization mod development, [read the TIBCO Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_how_to_use_a_visualization_mod.htm).
+For information on how to get started with visualization mod development, [read the Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_how_to_use_a_visualization_mod.htm).
 
 # Data Requirement
 
